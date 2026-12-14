@@ -1,8 +1,8 @@
-import './App.css';
+import '../App.css';
 import Typography from '@mui/material/Typography';
-import Login from './components/Login';
-import ProductList from './components/ProductList';
-import Reviews from './components/Reviews';
+import Login from '../components/Login';
+import ProductList from '../components/ProductList';
+import Reviews from '../components/Reviews';
 
 function App() {
   return (
